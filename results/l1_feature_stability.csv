@@ -1,0 +1,31 @@
+﻿feature,selection_frequency,selected_folds
+mean radius,0.04,1
+mean texture,0.52,13
+mean perimeter,0.08,2
+mean area,0.08,2
+mean smoothness,0.08,2
+mean compactness,0.16,4
+mean concavity,0.48,12
+mean concave points,0.92,23
+mean symmetry,0.12,3
+mean fractal dimension,0.56,14
+radius error,0.92,23
+texture error,0.56,14
+perimeter error,0.08,2
+area error,0.24,6
+smoothness error,0.6,15
+compactness error,0.72,18
+concavity error,0.04,1
+concave points error,0.16,4
+symmetry error,0.32,8
+fractal dimension error,0.72,18
+worst radius,1.0,25
+worst texture,1.0,25
+worst perimeter,0.76,19
+worst area,0.68,17
+worst smoothness,1.0,25
+worst compactness,0.04,1
+worst concavity,0.84,21
+worst concave points,0.96,24
+worst symmetry,0.96,24
+worst fractal dimension,0.16,4

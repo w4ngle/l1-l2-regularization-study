@@ -1,0 +1,11 @@
+{
+  "seed": 20261113,
+  "python": "3.12.4",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "scikit_learn": "1.6.1",
+  "matplotlib": "3.11.2",
+  "linear_repetitions": 30,
+  "logistic_outer_splits": 5,
+  "logistic_outer_repeats": 5
+}
